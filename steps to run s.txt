@@ -1,9 +1,0 @@
-
-
-conda activate rag_env
-
-uvicorn app:app --reload
-
-
-
-D:\MED-CHATBOT- - Copy\frontend -main  this is for frontend
